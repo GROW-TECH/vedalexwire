@@ -1,0 +1,108 @@
+/* =====================================================
+   VEDALEX — Premium Industrial Design System
+   Primary: Deep Black & Dark Navy (#070B12, #0B111B)
+   Surface: Dark Charcoal (#101824)
+   Text: White (#F7F8FA), Silver (#A5AFBD)
+   Accent: Industrial Red (#ED252D), Hover (#FF454D)
+   Typography: Outfit (Headings) + Inter (Body/UI)
+   Tagline: "Glow Smarter."
+===================================================== */
+
+:root {
+  /* Color Palette */
+  --bg-primary: #070B12;
+  --bg-secondary: #0B111B;
+  --bg-surface: #101824;
+  --bg-surface-elevated: #162232;
+  --bg-surface-card: #0E1624;
+
+  --text-primary: #F7F8FA;
+  --text-secondary: #A5AFBD;
+  --text-muted: #6E7D91;
+  --text-dim: #4B586B;
+
+  --accent-red: #ED252D;
+  --accent-red-hover: #FF454D;
+  --accent-red-glow: rgba(237, 37, 45, 0.28);
+  --accent-red-subtle: rgba(237, 37, 45, 0.12);
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-medium: rgba(255, 255, 255, 0.14);
+  --border-active: rgba(237, 37, 45, 0.55);
+
+  --font-display: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', 'Outfit', system-ui, -apple-system, sans-serif;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.45, 0, 0.55, 1);
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.65);
+  --shadow-glow: 0 0 35px rgba(237, 37, 45, 0.22);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 130px; /* header clearance */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scrollbar-gutter: stable;
+  background-color: var(--bg-primary);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* Custom scrollbar for modern browsers */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #05080E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1C283B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-red);
+}
+
+/* Text selection highlight */
+::selection {
+  background: var(--accent-red);
+  color: #FFFFFF;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img, svg, video {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+}

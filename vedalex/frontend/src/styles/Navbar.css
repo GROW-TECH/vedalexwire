@@ -1,0 +1,506 @@
+
+/* =========================================
+   VEDALEX NAVBAR — PREMIUM WHITE THEME
+========================================= */
+
+.vedalex-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid #e5e7eb;
+  transform:none;
+}
+
+.vedalex-header *,
+.vedalex-header *::before,
+.vedalex-header *::after {
+  box-sizing: border-box;
+}
+
+.vedalex-header.is-scrolled {
+  background: rgba(255, 255, 255, 0.98);
+  border-bottom-color: rgba(237, 37, 45, 0.18);
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.09);
+}
+
+/* =========================================
+   TOP BAR
+========================================= */
+
+.vedalex-topbar {
+  background: #f4f6f8;
+  border-bottom: 1px solid #e8ebef;
+  max-height: 42px;
+  overflow: hidden;
+  transition: max-height 0.35s ease, opacity 0.3s ease;
+  transform:none;
+}
+
+.vedalex-header.is-scrolled .vedalex-topbar {
+  max-height: 0;
+  opacity: 0;
+  border-bottom: none;
+}
+
+.topbar-inner {
+  width: 100%;
+  max-width: 1440px;
+  min-height: 38px;
+  margin: 0 auto;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.topbar-message {
+  margin: 0;
+  color: #596579;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.topbar-icon {
+  color: #ed252d;
+  font-size: 12px;
+}
+
+.topbar-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #202b3a;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.topbar-arrow {
+  color: #ed252d;
+  transition: transform 0.25s ease;
+}
+
+.topbar-link:hover {
+  color: #ed252d;
+}
+
+.topbar-link:hover .topbar-arrow {
+  transform: translate(2px, -2px);
+}
+
+/* =========================================
+   MAIN NAVBAR
+========================================= */
+
+.vedalex-navbar {
+  width: 100%;
+  max-width: 1440px;
+  min-height: 80px;
+  margin: 0 auto;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.vedalex-logo {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.vedalex-logo-image {
+  display: block;
+  width: 170px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.vedalex-logo:hover .vedalex-logo-image {
+  transform: scale(1.03);
+}
+
+/* =========================================
+   NAV LINKS
+========================================= */
+
+.vedalex-nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(14px, 2vw, 32px);
+}
+
+.nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 4px;
+  color: #596579;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: #ed252d;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #111827;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* =========================================
+   ENQUIRY BUTTON
+========================================= */
+
+.vedalex-enquiry-button {
+  min-height: 44px;
+  padding: 0 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-shrink: 0;
+  color: #fff;
+  background: #ed252d;
+  border: 1px solid #ed252d;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 5px 16px rgba(237, 37, 45, 0.18);
+  transition: transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.vedalex-enquiry-button:hover {
+  background: #c91821;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(237, 37, 45, 0.25);
+}
+
+.enquiry-arrow {
+  font-size: 15px;
+  transition: transform 0.25s ease;
+}
+
+.vedalex-enquiry-button:hover .enquiry-arrow {
+  transform: translate(3px, -2px);
+}
+
+/* =========================================
+   MOBILE MENU BUTTON
+========================================= */
+
+.vedalex-menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  background: #fff;
+  border: 1px solid #d9dee7;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.toggle-icon-line {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: #172033;
+  border-radius: 2px;
+  transition: transform 0.3s ease, opacity 0.25s ease;
+}
+
+.vedalex-menu-toggle:hover {
+  border-color: #ed252d;
+}
+
+.vedalex-menu-toggle.is-open .line-1 {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.vedalex-menu-toggle.is-open .line-2 {
+  opacity: 0;
+}
+
+.vedalex-menu-toggle.is-open .line-3 {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1080px) {
+  .vedalex-navbar {
+    min-height: 74px;
+    padding: 0 4%;
+    gap: 18px;
+  }
+
+  .vedalex-logo-image {
+    width: 145px;
+  }
+
+  .vedalex-nav-links {
+    gap: 14px;
+  }
+
+  .nav-link {
+    font-size: 12px;
+  }
+
+  .vedalex-enquiry-button {
+    min-height: 40px;
+    padding: 0 14px;
+    font-size: 11px;
+  }
+}
+
+/* =========================================
+   TABLET AND MOBILE
+========================================= */
+
+@media (max-width: 860px) {
+  .topbar-inner {
+    padding: 0 4%;
+    gap: 8px;
+  }
+
+  .vedalex-navbar {
+    position: relative;
+    min-height: 64px;
+    padding: 0 14px;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .vedalex-menu-toggle {
+    display: inline-flex;
+    position: static;
+    order: 0;
+    width: 38px;
+    height: 38px;
+    margin: 0;
+  }
+
+  .vedalex-logo {
+    order: 1;
+    flex-shrink: 0;
+  }
+
+  .vedalex-logo-image {
+    width: 135px;
+    max-width: none;
+    height: auto;
+  }
+
+  .vedalex-enquiry-button {
+    order: 2;
+    margin-left: auto;
+    min-height: 38px;
+    padding: 0 12px;
+    font-size: 11px;
+  }
+
+  /* Mobile dropdown */
+
+  .vedalex-nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 1001;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+    padding: 12px 16px 20px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-top: 2px solid #ed252d;
+    box-shadow: 0 20px 35px rgba(15, 23, 42, 0.12);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-8px);
+    transition: opacity 0.3s ease,
+      transform 0.3s ease,
+      visibility 0.3s ease;
+  }
+
+  .vedalex-nav-links.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .nav-link {
+    display: flex;
+    width: 100%;
+    padding: 13px 8px;
+    color: #465164;
+    font-size: 14px;
+    border-bottom: 1px solid #edf0f4;
+  }
+
+  .nav-link:hover,
+  .nav-link.active {
+    color: #ed252d;
+    background: #fff5f5;
+    padding-left: 14px;
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+}
+
+/* =========================================
+   IPHONE SE AND SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+  .topbar-inner {
+    padding: 0 10px;
+    gap: 6px;
+  }
+
+  .topbar-message {
+    font-size: 9px;
+    letter-spacing: 0.2px;
+    gap: 4px;
+  }
+
+  .topbar-link {
+    font-size: 10px;
+    gap: 4px;
+  }
+
+  .vedalex-navbar {
+    min-height: 56px;
+    padding: 0 12px;
+    gap: 8px;
+  }
+
+  .vedalex-menu-toggle {
+    width: 34px;
+    height: 34px;
+    border-radius: 5px;
+    order:0;
+
+  }
+
+  .toggle-icon-line {
+    width: 18px;
+  }
+
+  .vedalex-logo-image {
+    width: 112px;
+    order:1;
+  }
+
+  
+    .vedalex-enquiry-button {
+    order: 2;
+    display: inline-flex;
+    min-height: 34px;
+    padding: 0 8px;
+    font-size: 9px;
+    gap: 4px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    margin-left: auto;
+      margin-right: 12px;
+  }
+  
+
+  .vedalex-nav-links {
+    padding: 10px 12px 18px;
+  }
+}
+
+/* =========================================
+   VERY NARROW SCREENS
+========================================= */
+
+@media (max-width: 350px) {
+  .vedalex-navbar {
+    padding: 0 8px;
+    gap: 6px;
+  }
+
+  .vedalex-menu-toggle {
+    width: 32px;
+    height: 32px;
+  }
+
+  .vedalex-logo-image {
+    width: 104px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .vedalex-header,
+  .vedalex-topbar,
+  .vedalex-logo-image,
+  .nav-link,
+  .nav-link::after,
+  .vedalex-enquiry-button,
+  .enquiry-arrow,
+  .vedalex-nav-links,
+  .toggle-icon-line {
+    transition: none;
+  }
+}
